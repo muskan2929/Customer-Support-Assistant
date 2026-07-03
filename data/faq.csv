@@ -1,0 +1,21 @@
+question,answer,category
+How do I reset my password?,"Go to Settings > Account > Reset Password. You will receive an email with a reset link that is valid for 30 minutes.",Account
+How do I upgrade my subscription plan?,"Go to Settings > Billing > Change Plan, select your new plan, and confirm payment. The change applies immediately.",Billing
+How do I cancel my subscription?,"Go to Settings > Billing > Cancel Subscription. Your plan remains active until the end of the current billing cycle.",Billing
+Why was I charged twice this month?,"Duplicate charges usually happen due to a failed payment retry. Contact support with your invoice ID and we will issue a refund within 5 business days.",Billing
+How much storage do I get on the free plan?,"The free plan includes 5GB of storage. Paid plans start at 100GB.",Storage
+How do I upload files larger than 2GB?,"Files larger than 2GB require the desktop app, since browser uploads are limited to 2GB per file.",Storage
+"Can I share a folder with someone outside my organization?","Yes, go to the folder, click Share, and enter their email. External sharing must be enabled in Settings > Security.",Sharing
+How do I recover a deleted file?,"Deleted files are stored in Trash for 30 days. Go to Trash, select the file, and click Restore.",Storage
+Is my data encrypted?,"Yes, all files are encrypted at rest using AES-256 and in transit using TLS 1.3.",Security
+How do I enable two-factor authentication?,"Go to Settings > Security > Two-Factor Authentication and follow the setup steps using an authenticator app.",Security
+Why is my upload speed slow?,"Slow uploads are usually caused by local network issues or large batch uploads. Try uploading fewer files at once or check your internet connection.",Technical
+"The app is crashing on startup, what should I do?","Try clearing the app cache in Settings > Advanced > Clear Cache, or reinstall the latest version of the app.",Technical
+How do I invite team members to my workspace?,"Go to Workspace > Members > Invite, enter their email address, and assign a role.",Team
+What roles are available for team members?,"Available roles are Admin, Editor, and Viewer. Admins can manage billing and members.",Team
+How do I contact customer support?,"You can reach support via the in-app chat, or email support@cloudnest.com. Average response time is 4 hours.",Support
+"Do you offer refunds?","Refunds are available within 14 days of purchase for annual plans. Monthly plans are non-refundable after the billing date.",Billing
+How do I export all my data?,"Go to Settings > Data > Export All, choose a format (ZIP or CSV for metadata), and we will email you a download link.",Storage
+"Can I use CloudNest on multiple devices?","Yes, you can be logged in on up to 5 devices simultaneously on paid plans, and 2 devices on the free plan.",Account
+How do I change my email address?,"Go to Settings > Account > Email, enter the new email, and verify it via the confirmation link sent to your old email.",Account
+What happens to my files if I downgrade my plan?,"If your usage exceeds the new plan's storage limit, files remain safe but you cannot upload new files until you are under the limit.",Billing
